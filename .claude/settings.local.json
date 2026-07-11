@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(BASE=\"/Users/yash/Desktop/austin_research/projects/MLOps-Pipeline-with-Drift-Detection \" *)"
+      "Bash(BASE=\"/Users/yash/Desktop/austin_research/projects/MLOps-Pipeline-with-Drift-Detection \" *)",
+      "WebSearch"
     ],
     "additionalDirectories": [
       "/Users/yash/Desktop/austin_research/projects/MLOps-Pipeline-with-Drift-Detection /data",
